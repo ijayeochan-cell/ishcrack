@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="이세계 외상센터 - 인간과 이종족의 중증외상을 24시간 진료하는 가상 권역외상센터 공식 홈페이지" />
+  <title>이세계 외상센터 | 공식 홈페이지</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+
+  <div class="top-alert" role="status">
+    <div class="wrap alert-inner">
+      <strong>24시간 중증외상 접수</strong>
+      <span>종족·신분·지불능력과 관계없이 PRI 우선순위에 따라 진료합니다.</span>
+      <button class="text-button" type="button" data-open="transferModal">응급 이송 안내</button>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-main">
+      <a class="brand" href="#top" aria-label="이세계 외상센터 홈">
+        <span class="brand-mark" aria-hidden="true">✚</span>
+        <span class="brand-copy">
+          <strong>이세계 외상센터</strong>
+          <small>OTHERWORLD TRAUMA CENTER</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryNav">메뉴</button>
+      <nav class="primary-nav" id="primaryNav" aria-label="주요 메뉴">
+        <a href="#center">센터소개</a>
+        <a href="#care">진료안내</a>
+        <a href="#staff">의료진</a>
+        <a href="#air">하늘응급대</a>
+        <a href="#facility">시설안내</a>
+        <a href="#guide">환자·보호자</a>
+      </nav>
+      <button class="header-emergency" type="button" data-open="transferModal">응급 이송 요청</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-label="이세계 외상센터 소개">
+      <div class="hero-shade"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">REGIONAL TRAUMA CARE · 24/7</p>
+          <h1>중증외상,<br><strong>종족을 가리지 않습니다.</strong></h1>
+          <p class="hero-lead">현대 외상의학과 이세계 치유술을 함께 적용해 초기 평가, 응급수술, 마력성 손상 처치, 중환자 관리, 공중 이송을 한 체계로 운영합니다.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#care">진료 절차 보기</a>
+            <button class="button secondary" type="button" data-open="priModal">PRI 중증도 안내</button>
+          </div>
+          <dl class="hero-stats" aria-label="현재 운영 현황">
+            <div><dt>응급병상</dt><dd>4</dd></div>
+            <div><dt>수술실</dt><dd>1</dd></div>
+            <div><dt>하늘응급대</dt><dd>1팀</dd></div>
+            <div><dt>진료대상</dt><dd>전 종족</dd></div>
+          </dl>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-photo hero-photo-main" style="--photo:url('https://itimg.kr/3600/ish1/CG/E/01.webp')"></div>
+          <div class="hero-photo hero-photo-small one" style="--photo:url('https://itimg.kr/3600/ish1/CG/A/02.webp')"></div>
+          <div class="hero-photo hero-photo-small two" style="--photo:url('https://itimg.kr/3600/ish1/CG/F/01.webp')"></div>
+          <div class="hero-seal">
+            <span>TRAUMA</span><strong>24H</strong><span>MAGIC × MEDICINE</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-quick wrap" aria-label="빠른 메뉴">
+        <a href="#care"><span>01</span><strong>응급진료 절차</strong><small>접수부터 수술까지</small></a>
+        <a href="#staff"><span>02</span><strong>의료진 찾기</strong><small>전문분야별 안내</small></a>
+        <a href="#air"><span>03</span><strong>와이번 이송</strong><small>현장·산악·던전</small></a>
+        <a href="#facility"><span>04</span><strong>시설 안내</strong><small>병동·치유술실</small></a>
+      </div>
+    </section>
+
+    <section class="section intro" id="center">
+      <div class="wrap two-col">
+        <div>
+          <p class="section-kicker">CENTER OVERVIEW</p>
+          <h2>작은 진료소에서 시작한<br>이세계 중증외상 전담기관</h2>
+        </div>
+        <div class="prose">
+          <p>이세계 외상센터는 외상으로 생명이 위급한 환자를 우선 진료합니다. 출혈, 다발성 골절, 압궤손상, 비행종 추락외상, 마력회로 파열, 저주 침식 등 종족별 손상 양상을 함께 평가합니다.</p>
+          <p>치유마법은 상처를 빠르게 닫을 수 있지만 이물질, 잘못 맞은 골절, 감염 조직까지 그대로 봉합할 수 있습니다. 센터는 먼저 손상의 원인을 정리하고 필요한 외과 처치를 시행한 뒤 치유술을 병행하는 협진 원칙을 사용합니다.</p>
+          <button class="inline-link" type="button" data-open="principleModal">협진 원칙 자세히 보기 →</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section care-section" id="care">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">EMERGENCY CARE</p>
+            <h2>응급진료 절차</h2>
+          </div>
+          <p>내원 순서가 아니라 <strong>PRI 중증도</strong>에 따라 진료 순서가 결정됩니다.</p>
+        </div>
+
+        <ol class="care-flow">
+          <li><span>01</span><strong>접수·이송 연락</strong><p>직접 내원 또는 하늘응급대 이송 요청</p></li>
+          <li><span>02</span><strong>PRI 분류</strong><p>생명위협, 호흡, 순환, 마력 불안정 평가</p></li>
+          <li><span>03</span><strong>초기 소생</strong><p>기도·출혈·쇼크 및 마력성 손상 우선 처치</p></li>
+          <li><span>04</span><strong>수술·치유 협진</strong><p>외과 처치와 치유술 적용 순서 결정</p></li>
+          <li><span>05</span><strong>중환자 관리</strong><p>종족별 생리와 후유증을 반영해 집중관찰</p></li>
+        </ol>
+
+        <div class="pri-panel">
+          <div class="pri-copy">
+            <p class="section-kicker">PRI · PRIORITY RESPONSE INDEX</p>
+            <h3>현재 환자의 위험도를 먼저 봅니다.</h3>
+            <p>PRI는 진료비, 신분, 종족이 아니라 지금 치료가 늦어졌을 때의 위험을 기준으로 분류합니다.</p>
+          </div>
+          <div class="pri-list" role="list">
+            <button class="pri-item red" type="button" data-pri="🔴 긴급|즉시 처치가 필요한 생명위협 상태입니다. 중증 출혈, 기도 폐쇄, 불안정 쇼크 등이 포함됩니다."><b>🔴 긴급</b><span>즉시 처치</span></button>
+            <button class="pri-item orange" type="button" data-pri="🟠 응급|짧은 시간 안에 악화 가능성이 높은 상태입니다. 지속 출혈, 주요 골절, 마력핵 불안정 등을 우선 평가합니다."><b>🟠 응급</b><span>신속 평가</span></button>
+            <button class="pri-item yellow" type="button" data-pri="🟡 준응급|안정적이지만 처치가 필요한 상태입니다. 통증, 폐쇄성 골절, 경증 저주 손상 등이 해당됩니다."><b>🟡 준응급</b><span>대기 가능</span></button>
+            <button class="pri-item green" type="button" data-pri="🟢 비응급|생명위협이 낮고 외래 또는 순차 처치가 가능한 상태입니다."><b>🟢 비응급</b><span>순차 진료</span></button>
+            <button class="pri-item black" type="button" data-pri="⚫ 사망·소생판단|심정지 또는 생명반응이 확인되지 않는 상태입니다. 소생 가능성과 자원을 즉시 평가합니다."><b>⚫ 사망·소생판단</b><span>소생 평가</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section staff-section" id="staff">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">MEDICAL TEAM</p>
+            <h2>의료진 소개</h2>
+          </div>
+          <p>각자의 전문분야는 다르지만, 치료 결정은 한 팀으로 내립니다.</p>
+        </div>
+        <div class="staff-filter" role="group" aria-label="의료진 필터">
+          <button class="chip is-active" type="button" data-filter="all">전체</button>
+          <button class="chip" type="button" data-filter="care">치료·수술</button>
+          <button class="chip" type="button" data-filter="support">간호·약제</button>
+          <button class="chip" type="button" data-filter="transport">응급이송</button>
+        </div>
+        <div class="staff-grid" id="staffGrid"></div>
+      </div>
+    </section>
+
+    <section class="section air-section" id="air">
+      <div class="wrap air-grid">
+        <div class="air-visual">
+          <img src="https://itimg.kr/3600/ish1/CG/G/01.webp" alt="응급수송용 와이번 형태의 브리아" />
+          <div class="air-badge">AERIAL TRAUMA RESPONSE</div>
+        </div>
+        <div class="air-copy">
+          <p class="section-kicker">SKY EMERGENCY UNIT</p>
+          <h2>하늘응급대</h2>
+          <p>마차로 접근하기 어려운 산악, 광산, 던전, 전장 환자를 와이번으로 이송합니다. 비행 중에도 환자 고정, 기도 확보, 출혈 압박 등 최소 응급처치를 유지합니다.</p>
+          <dl class="air-facts">
+            <div><dt>기수</dt><dd>세이라 드레이크</dd></div>
+            <div><dt>수송 파트너</dt><dd>브리아</dd></div>
+            <div><dt>주요 임무</dt><dd>현장 접근 · 중증환자 이송 · 대형 재난 대응</dd></div>
+          </dl>
+          <button class="button primary" type="button" data-open="transferModal">이송 요청 절차</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section facility-section" id="facility">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">FACILITIES</p>
+            <h2>시설 안내</h2>
+          </div>
+          <button class="inline-link" type="button" data-open="facilityModal">전체 시설 20개 보기 →</button>
+        </div>
+        <div class="facility-grid">
+          <article class="facility-card"><span>ER</span><h3>응급실</h3><p>PRI 분류와 초기 소생을 시행하는 첫 진료 공간</p></article>
+          <article class="facility-card"><span>OR</span><h3>제1수술실</h3><p>개복·정복·이물 제거 등 응급 외과 처치</p></article>
+          <article class="facility-card"><span>ICU</span><h3>중환자실</h3><p>호흡·순환·마력상태를 지속 감시하는 집중관리 구역</p></article>
+          <article class="facility-card"><span>MAG</span><h3>치유술실</h3><p>엘리아네가 담당하는 마법의료 및 회복술 공간</p></article>
+          <article class="facility-card"><span>ISO</span><h3>저주격리실</h3><p>저주·마력오염·감염성 이상을 별도 관리</p></article>
+          <article class="facility-card"><span>AIR</span><h3>와이번 착륙장</h3><p>하늘응급대의 출동과 환자 인계 구역</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section species-section" aria-labelledby="speciesTitle">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">SPECIES CARE</p>
+            <h2 id="speciesTitle">종족별 진료</h2>
+          </div>
+          <p>인간 해부학을 모든 환자에게 그대로 적용하지 않습니다.</p>
+        </div>
+        <div class="species-tabs" role="tablist" aria-label="종족별 진료 안내">
+          <button class="species-tab is-active" type="button" role="tab" aria-selected="true" data-species="humanoid">인간형</button>
+          <button class="species-tab" type="button" role="tab" aria-selected="false" data-species="avian">비행종</button>
+          <button class="species-tab" type="button" role="tab" aria-selected="false" data-species="large">대형종</button>
+          <button class="species-tab" type="button" role="tab" aria-selected="false" data-species="mana">마력계</button>
+          <button class="species-tab" type="button" role="tab" aria-selected="false" data-species="fluid">변형생물</button>
+        </div>
+        <div class="species-panel" id="speciesPanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section history-section">
+      <div class="wrap history-grid">
+        <div>
+          <p class="section-kicker">CENTER HISTORY</p>
+          <h2>한 번에 네 명밖에 받을 수 없었던 병원</h2>
+          <p>현재도 시설은 넉넉하지 않습니다. 대신 처음보다 더 빠르게 판단하고, 더 많은 종족을 이해하고, 더 먼 곳의 환자를 데려올 수 있게 됐습니다.</p>
+        </div>
+        <ol class="timeline">
+          <li><span>01</span><div><strong>외상진료소 개소</strong><p>창고를 개조해 병상 4개, 수술실 1개로 시작</p></div></li>
+          <li><span>02</span><div><strong>마법의료 협진 정착</strong><p>외과 처치와 치유술의 순서를 표준화</p></div></li>
+          <li><span>03</span><div><strong>하늘응급대 운영</strong><p>세이라와 브리아의 현장 이송 체계 구축</p></div></li>
+          <li><span>04</span><div><strong>종족특수진료 확대</strong><p>하피·슬라임·마족 등 비인간 환자 진료지침 마련</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section guide-section" id="guide">
+      <div class="wrap guide-grid">
+        <div>
+          <p class="section-kicker">PATIENT & CARER GUIDE</p>
+          <h2>환자·보호자 안내</h2>
+          <div class="guide-list">
+            <button type="button" data-guide="응급환자는 신분·종족·지불능력과 관계없이 PRI 우선순위에 따라 진료합니다."><span>01</span>진료 순서 안내</button>
+            <button type="button" data-guide="치유술, 저주해제, 수술에는 서로 다른 동의가 필요할 수 있습니다. 의식이 없는 환자는 생명보존을 우선합니다."><span>02</span>치료 동의</button>
+            <button type="button" data-guide="환자 종족, 복용 포션, 사용 중인 마법, 저주 이력, 알레르기 또는 독성 노출 여부를 알려주십시오."><span>03</span>내원 시 준비사항</button>
+            <button type="button" data-guide="대형종·비행종·수중호흡종은 내원 전 가능하면 연락해 주십시오. 필요한 처치 공간을 먼저 확보합니다."><span>04</span>특수종족 내원</button>
+          </div>
+        </div>
+        <aside class="notice-card">
+          <span>NOTICE</span>
+          <h3>치유마법을 먼저 사용하지 마십시오.</h3>
+          <p>관통상, 개방성 골절, 이물질 삽입, 감염 의심 환자는 치유술로 상처를 닫기 전에 의료진의 평가가 필요합니다.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section faq-section">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="section-kicker">FAQ</p><h2>자주 묻는 질문</h2></div>
+        </div>
+        <div class="faq-list">
+          <details><summary>몬스터도 진료받을 수 있나요?</summary><p>의사소통과 안전 확보가 가능하고 의료적 처치가 필요한 생명체라면 진료대상으로 봅니다. 종족에 따른 차별보다 의료적 위험도를 먼저 평가합니다.</p></details>
+          <details><summary>치유마법만으로 치료할 수는 없나요?</summary><p>단순 상처에는 효과적이지만 이물질, 골절 정렬, 감염, 내부출혈이 있는 경우 먼저 원인을 교정해야 합니다. 반대로 마력회로 손상이나 저주성 손상은 치유술이 필수적인 경우도 있습니다.</p></details>
+          <details><summary>드래곤 같은 대형종도 받을 수 있나요?</summary><p>현재 실내 병상 수용에는 한계가 있어 병원 앞마당 또는 대형종 치료장을 사용합니다. 필요 시 현장 의료팀이 직접 출동합니다.</p></details>
+          <details><summary>치료비가 없으면 진료를 못 받나요?</summary><p>생명을 위협하는 응급상황에서는 치료비보다 안정화를 우선합니다. 이후 비용과 지원방법을 별도로 협의합니다.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div><strong>이세계 외상센터</strong><p>중증외상 · 종족특수외상 · 마력성 손상 · 공중응급이송</p></div>
+      <div><span>응급진료</span><strong>24시간 운영</strong></div>
+      <div><span>현재 규모</span><strong>병상 4 · 수술실 1</strong></div>
+    </div>
+    <div class="wrap footer-bottom">본 페이지는 작품 세계관용 가상 의료기관 홈페이지입니다.</div>
+  </footer>
+
+  <div class="modal" id="staffModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="staffModalTitle">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel staff-modal-panel">
+      <button class="modal-close" type="button" data-close aria-label="닫기">×</button>
+      <div id="staffModalContent"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="transferModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="transferTitle">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel">
+      <button class="modal-close" type="button" data-close aria-label="닫기">×</button>
+      <p class="section-kicker">EMERGENCY TRANSFER</p>
+      <h2 id="transferTitle">응급 이송 안내</h2>
+      <ol class="modal-steps">
+        <li><b>1</b><span>사고 위치와 접근 가능한 표식을 알려주십시오.</span></li>
+        <li><b>2</b><span>환자 종족, 의식·호흡 상태, 출혈 여부를 전달합니다.</span></li>
+        <li><b>3</b><span>하늘응급대가 이륙하며 병원은 병상·수술실을 확보합니다.</span></li>
+        <li><b>4</b><span>비행 중 상태 변화는 세이라가 지속 보고합니다.</span></li>
+      </ol>
+      <p class="modal-note">※ 악천후, 대형 비행종 출현, 공역 전투 중에는 출동이 지연될 수 있습니다.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="priModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="priTitle">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel">
+      <button class="modal-close" type="button" data-close aria-label="닫기">×</button>
+      <p class="section-kicker">PRI</p>
+      <h2 id="priTitle">PRI 중증도 분류</h2>
+      <div class="pri-modal-list">
+        <div><b>🔴 긴급</b><span>즉시 처치가 필요한 생명위협</span></div>
+        <div><b>🟠 응급</b><span>짧은 시간 내 악화 가능성이 높은 상태</span></div>
+        <div><b>🟡 준응급</b><span>안정적이나 처치가 필요한 상태</span></div>
+        <div><b>🟢 비응급</b><span>순차 진료가 가능한 상태</span></div>
+        <div><b>⚫ 사망·소생판단</b><span>심정지·무반응 상태의 소생 가능성 평가</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="principleModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="principleTitle">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel wide">
+      <button class="modal-close" type="button" data-close aria-label="닫기">×</button>
+      <p class="section-kicker">COOPERATIVE CARE</p>
+      <h2 id="principleTitle">현대 외상의학 × 마법의료</h2>
+      <div class="principle-grid">
+        <div><strong>먼저 원인을 교정합니다.</strong><p>이물질, 출혈점, 골절 정렬, 괴사조직을 먼저 확인합니다.</p></div>
+        <div><strong>치유술을 적절한 시점에 사용합니다.</strong><p>상처를 닫는 것보다 올바른 상태로 회복시키는 것을 우선합니다.</p></div>
+        <div><strong>현대의학도 만능이 아닙니다.</strong><p>마력회로 파열, 저주, 슬라임핵 손상 등은 현지 의학 지식이 필요합니다.</p></div>
+        <div><strong>종족별 해부와 생리를 따릅니다.</strong><p>인간 기준 수치와 치료법을 모든 종족에 그대로 적용하지 않습니다.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="facilityModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="facilityTitle">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel wide">
+      <button class="modal-close" type="button" data-close aria-label="닫기">×</button>
+      <p class="section-kicker">FACILITY DIRECTORY</p>
+      <h2 id="facilityTitle">전체 시설 안내</h2>
+      <div class="facility-directory" id="facilityDirectory"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
